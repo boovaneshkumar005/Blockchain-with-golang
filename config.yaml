@@ -1,0 +1,9 @@
+consensus: pow
+initialDifficulty: 2
+miningReward: 50
+nodeAddress: localhost
+p2pPort: 3001
+apiPort: 3000
+minerAddress: ""
+targetBlockTime: 10m
+
